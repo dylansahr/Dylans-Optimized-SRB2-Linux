@@ -1,8 +1,8 @@
-Dylan's Optimized SRB2 Build V1.6.0 for Linux
+Dylan's Optimized SRB2 Build V1.6.1 for Linux
 
 Install a C compiler, make, pkg-config, and development packages for SDL2,
 SDL2_mixer, libpng, zlib, curl, and miniupnpc. Run sh ./build-native-linux.sh.
-The executable is built in bin-linux-v160-native. To include GME and OpenMPT
+The executable is built in bin-linux-v161-native. To include GME and OpenMPT
 decoders, install their development packages and run the script with
 --full-music. Supply the official SRB2 2.2.15 game data separately.
 

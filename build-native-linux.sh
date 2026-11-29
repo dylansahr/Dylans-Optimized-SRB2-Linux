@@ -9,7 +9,7 @@ fi
 
 
 exec make -C "$source_dir/src" -j"${BUILD_JOBS:-4}" LINUX64=1 X86_64=1 SDL=1 \
-    RELAXWARNINGS=1 EXENAME=srb2-v1.6.0-linux-x86_64 \
-    DBGNAME=srb2-v1.6.0-linux-x86_64.debug \
-    makedir=../make-linux-v160-native bin=../bin-linux-v160-native \
+    RELAXWARNINGS=1 EXENAME=srb2-v1.6.1-linux-x86_64 \
+    DBGNAME=srb2-v1.6.1-linux-x86_64.debug \
+    makedir=../make-linux-v161-native bin=../bin-linux-v161-native \
     $music_flags "$@"
