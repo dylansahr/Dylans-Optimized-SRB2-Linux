@@ -4,11 +4,11 @@ set -eu
 # Use a clean Debian 12 x86_64 build environment with the documented dependencies.
 kit=$(CDPATH= cd -- "$(dirname -- "$0")" && pwd)
 source_dir="$kit"
-work=$(realpath -m "${SRB2_BUILD_DIR:-"$HOME/srb2-v170-linux-build"}")
+work=$(realpath -m "${SRB2_BUILD_DIR:-"$HOME/srb2-v171-linux-build"}")
 jobs=${BUILD_JOBS:-6}
 prefix="$work/deps"
 package="$work/package"
-name=srb2-v1.7.0-linux-x86_64
+name=srb2-v1.7.1-linux-x86_64
 
 # SDL3 builds include GME and OpenMPT by default.
 if [ "${1:-}" = --full-music ]; then
@@ -47,4 +47,4 @@ install -m 644 "$prefix/lib/libSDL3_mixer.so.0" "$package/lib/libSDL3_mixer.so.0
 install -m 644 "$prefix/share/licenses/SDL3/LICENSE.txt" "$package/licenses/SDL3.txt"
 install -m 644 "$prefix/share/licenses/SDL3_mixer/LICENSE.txt" "$package/licenses/SDL3_mixer.txt"
 strip --strip-debug "$package/$name"
-tar -czf "$work/SRB2-Linux-x86_64-V1.7.0.tar.gz" -C "$package" .
+tar -czf "$work/SRB2-Linux-x86_64-V1.7.1.tar.gz" -C "$package" .

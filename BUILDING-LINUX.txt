@@ -1,4 +1,4 @@
-Dylan's Optimized SRB2 Build V1.7.0 for Linux
+Dylan's Optimized SRB2 Build V1.7.1 for Linux
 
 Build on Debian 12 x86-64. Install the compiler, build tools, and SDL and game dependencies below.
 
@@ -12,6 +12,6 @@ sudo apt-get install --no-install-recommends \
   libdbus-1-dev libudev-dev libibus-1.0-dev libgl1-mesa-dri libxtst-dev libxinerama-dev \
   libxxf86vm-dev wayland-protocols libsamplerate0-dev
 
-From this source folder, run sh ./build-native-linux.sh. It builds the included SDL3 and SDL3_mixer sources, then writes SRB2-Linux-x86_64-V1.7.0.tar.gz in $HOME/srb2-v170-linux-build. Set SRB2_BUILD_DIR to use a different output path.
+From this source folder, run sh ./build-native-linux.sh. It builds the included SDL3 and SDL3_mixer sources, then writes SRB2-Linux-x86_64-V1.7.1.tar.gz in $HOME/srb2-v171-linux-build. Set SRB2_BUILD_DIR to use a different output path.
 
 See PLAYING.md for starting the packaged game with the standard SRB2 2.2.15 data.

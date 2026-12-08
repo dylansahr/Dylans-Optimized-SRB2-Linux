@@ -1,4 +1,4 @@
-# SRB2 Optimized V1.7.0 for Linux
+# SRB2 Optimized V1.7.1 for Linux
 
 Run `./launch-srb2.sh` from your SRB2 2.2.15 game data folder, or set
 `SRB2_DATA_DIR` to that folder. The archive preserves the launcher's executable bit.

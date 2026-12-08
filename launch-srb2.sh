@@ -14,4 +14,4 @@ else
     exit 2
 fi
 cd -- "$game_dir"
-exec "$script_dir/srb2-v1.7.0-linux-x86_64" "$@"
+exec "$script_dir/srb2-v1.7.1-linux-x86_64" "$@"
