@@ -28,3 +28,6 @@
 #Appveyor
 /appveyor.yml -crlf -whitespace
 # Other
+
+/build-native-linux.sh text eol=lf
+/launch-srb2.sh text eol=lf

@@ -1,11 +1,17 @@
-Dylan's Optimized SRB2 Build V1.6.1 for Linux
+Dylan's Optimized SRB2 Build V1.7.0 for Linux
 
-Install a C compiler, make, pkg-config, and development packages for SDL2,
-SDL2_mixer, libpng, zlib, curl, and miniupnpc. Run sh ./build-native-linux.sh.
-The executable is built in bin-linux-v161-native. To include GME and OpenMPT
-decoders, install their development packages and run the script with
---full-music. Supply the official SRB2 2.2.15 game data separately.
+Build on Debian 12 x86-64. Install the compiler, build tools, and SDL and game dependencies below.
 
-The distributed x86_64 executable targets glibc 2.17 and uses SDL2 2.0.18 or
-newer and the OpenSSL build of libcurl.so.4 from the host system. The release
-bundles SDL2_mixer. Host libraries can require a newer glibc.
+sudo apt-get update
+sudo apt-get install --no-install-recommends \
+  build-essential cmake ninja-build pkg-config ca-certificates libpng-dev zlib1g-dev \
+  libcurl4-openssl-dev libminiupnpc-dev libgme-dev libopenmpt-dev libxmp-dev libopusfile-dev \
+  libwavpack-dev libasound2-dev libpulse-dev libpipewire-0.3-dev libx11-dev libxext-dev \
+  libxrandr-dev libxcursor-dev libxfixes-dev libxi-dev libxss-dev libxkbcommon-dev \
+  libwayland-dev libdecor-0-dev libgl-dev libegl-dev libgles-dev libdrm-dev libgbm-dev \
+  libdbus-1-dev libudev-dev libibus-1.0-dev libgl1-mesa-dri libxtst-dev libxinerama-dev \
+  libxxf86vm-dev wayland-protocols libsamplerate0-dev
+
+From this source folder, run sh ./build-native-linux.sh. It builds the included SDL3 and SDL3_mixer sources, then writes SRB2-Linux-x86_64-V1.7.0.tar.gz in $HOME/srb2-v170-linux-build. Set SRB2_BUILD_DIR to use a different output path.
+
+See PLAYING.md for starting the packaged game with the standard SRB2 2.2.15 data.
